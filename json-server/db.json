@@ -1,0 +1,40 @@
+{
+  "users": [
+    {
+      "name": "Tony Stark",
+      "age": "27",
+      "email": "tony.stark@example.com",
+      "id": "1e20"
+    },
+    {
+      "id": "1e21",
+      "name": "Harvard Stark",
+      "age": 60,
+      "email": "harvard.stark@example.com"
+    },
+    {
+      "name": "Dr.Doom",
+      "age": "29",
+      "email": "dr.doom@example.com",
+      "id": "1e22"
+    },
+    {
+      "id": "1e25",
+      "name": "Captain",
+      "age": "35",
+      "email": "captain@test.com"
+    },
+    {
+      "id": "73f4",
+      "name": "Thor",
+      "age": "50",
+      "email": "thor@test.com"
+    },
+    {
+      "name": "Spider",
+      "age": "19",
+      "email": "spider@example.com",
+      "id": "b189"
+    }
+  ]
+}

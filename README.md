@@ -1,1 +1,29 @@
-# React-JS-Code
+## React (Vite) Course Topics
+
+- Introduction
+- Vite Setup (Windows)
+- Mac Setup
+- Hello World in React
+- Folder Structure
+- What is a Component
+- Import & Export
+- JSX & Curly Braces
+- Click Events
+- State Management (useState)
+- Toggle / Hide & Show Elements
+- Conditional Rendering
+- Props & Advanced Props
+- Handling Forms (onChange, Input, Checkbox, Radio, Select)
+- Looping with map, Keys & Reusable Components
+- Introduction to Hooks
+- useEffect Hook
+- Styled Components
+- Bootstrap with React
+- useRef Hook
+- Passing Functions as Props & Lifting State Up
+- Updating Objects & Arrays in State
+- Custom Hooks
+- Context API
+- Tailwind CSS Setup
+- Full CRUD Operations (GET, POST, PUT, DELETE)
+- Simple Form Validation
